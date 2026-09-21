@@ -135,7 +135,7 @@
       "aggregateRating": {
         "@type": "AggregateRating",
         "ratingValue": "4.7",
-        "reviewCount": 4460
+        "reviewCount": "4480"
       },
       "award": [
         "Subaru Love Promise community commitment"
@@ -389,12 +389,6 @@
     font-size: 11px; letter-spacing: 0.16em; text-transform: uppercase;
     color: var(--blue-deep);
   }
-  .hero-photo.full-bleed .credit {
-    position: absolute;
-    bottom: 24px; right: clamp(20px, 4vw, 56px);
-    color: var(--white);
-    text-shadow: 0 1px 8px rgba(0,0,0,.45);
-  }
 
   /* ---------- Article body grid (sticky TOC + column) ---------- */
   .article-grid {
@@ -474,7 +468,7 @@
   .gutter .chip .sub { font-size: 12px; color: var(--muted); margin-top: 4px; }
 
   /* ---------- Section + typography ---------- */
-  section.s { scroll-margin-top: 32px; padding: 64px 0; border-top: 1px solid var(--rule); }
+  section.s { scroll-margin-top: 32px; padding: 52px 0; border-top: 1px solid var(--rule); }
   section.s:first-of-type { border-top: none; padding-top: 8px; }
   .section-num {
     display: flex; align-items: baseline; gap: 16px;
@@ -534,6 +528,7 @@
     letter-spacing: -0.005em;
     text-wrap: balance;
   }
+  blockquote.pull:last-child { margin-bottom: 0; border-bottom: none; }
   blockquote.pull cite {
     display: block;
     margin-top: 24px;
@@ -722,11 +717,12 @@
   }
   .cross-table table {
     width: 100%;
+    table-layout: fixed;
     border-collapse: collapse;
     font-size: 14px;
   }
   .cross-table thead th {
-    text-align: center;
+    text-align: left;
     padding: 18px 16px;
     font-size: 11px;
     letter-spacing: 0.16em;
@@ -737,7 +733,6 @@
     background: var(--paper-2);
     vertical-align: top;
   }
-  .cross-table thead th:first-child { text-align: left; }
   .cross-table thead th .model {
     display: block;
     font-family: var(--display);
@@ -779,9 +774,10 @@
     text-transform: uppercase;
     color: var(--muted);
     font-weight: 600;
-    width: 22%;
+    width: 27%;
     background: var(--paper-2);
   }
+  .cross-table col.compare { width: 36.5%; }
   .cross-table tbody td {
     font-family: var(--display);
     font-size: 15px;
@@ -1272,13 +1268,13 @@
   <div class="wrap">
     <div class="eyebrow"><span class="pip"></span> Used &amp; CPO Sales · Dalton Subaru National City</div>
     <h1>The <em>used Subaru dealer</em> on the National City Mile of Cars.</h1>
-    <p class="deck">Inspected pre-owned and Subaru Certified Pre-Owned (CPO) Outback, Forester, Crosstrek, Impreza, and Ascent models on one lot at 2829 National City Blvd. Browse today's used inventory at subarudalton.com, then drive your shortlist back to back in one visit.</p>
+    <p class="deck">Inspected pre-owned and Subaru Certified Pre-Owned Outback, Forester, Crosstrek, Impreza, and Ascent models on one lot. View today's inventory at subarudalton.com, then drive your shortlist in one visit.</p>
 
     <div class="hero-meta">
       <div class="item"><div class="lbl">Address</div><div class="val">2829 National City Blvd<small>National City, CA 91950</small></div></div>
       <div class="item"><div class="lbl">Sales Hours</div><div class="val">Mon-Sat 8:30-8<small>Sun 10-6</small></div></div>
       <div class="item"><div class="lbl">Contact</div><div class="val"><a class="tel" href="https://www.subarudalton.com/contactus.aspx">Dalton Subaru Contact Portal</a><small>Mile of Cars · National City</small></div></div>
-      <div class="item"><div class="lbl">Reviews</div><div class="val"><a class="tel" href="https://www.google.com/search?q=dalton+subaru#lrd=0x80d95212f409b72d:0xd568cfc83045d35,1,,,," target="_blank" rel="noopener">4.7 ★ · 4,460<small>Google · Dalton Subaru</small></a></div></div>
+      <div class="item"><div class="lbl">Reviews</div><div class="val"><a class="tel" href="https://www.google.com/search?q=dalton+subaru#lrd=0x80d95212f409b72d:0xd568cfc83045d35,1,,,," target="_blank" rel="noopener">4.7 ★ · 4,480<small>Google · Dalton Subaru</small></a></div></div>
     </div>
   </div>
 
@@ -1290,7 +1286,6 @@
          fetchpriority="high"
          width="2390"
          height="1792" />
-    <span class="credit">DALTON SUBARU NATIONAL CITY · PRE-OWNED</span>
     <figcaption class="visually-hidden">Used and Subaru Certified Pre-Owned vehicles at Dalton Subaru National City on the National City Mile of Cars, serving San Diego County.</figcaption>
   </figure>
 </header>
@@ -1334,7 +1329,9 @@
           Private-party cars look cheaper on the surface. They rarely are once you add reconditioning, a smog certification, and the risk of a hidden problem.
         </blockquote>
 
-        <p>At Dalton Subaru National City, the recon is already done before you sign. We serve drivers from National City, Chula Vista, and across San Diego County. Many of our customers are returning owners who knew this store under its former name, Frank Subaru. The team is the same. The location is the same.</p>
+        <p>At Dalton Subaru National City, the recon is already done before you sign. We serve drivers from National City, Chula Vista, and across San Diego County.</p>
+
+        <p>Many of our customers are returning owners who knew this store under its former name, Frank Subaru. The team is the same. The location is the same.</p>
 
         <p>This page covers used and Certified Pre-Owned Subarus specifically. If you want a brand-new build, start with the <a href="https://www.subarudalton.com/searchnew-national-city-ca.aspx" rel="noopener">new inventory</a> at subarudalton.com instead.</p>
 
@@ -1350,6 +1347,7 @@
         <!-- Desktop: used vs CPO comparison table -->
         <div class="cross-table">
           <table>
+            <colgroup><col><col class="compare"><col class="compare"></colgroup>
             <thead>
               <tr>
                 <th><span class="visually-hidden">Comparison</span></th>
@@ -1366,22 +1364,22 @@
             </thead>
             <tbody>
               <tr>
-                <th>Multi-point inspection</th>
+                <th>Inspection</th>
                 <td data-label="Used">Yes — dealer inspection</td>
-                <td class="featured" data-label="CPO">Yes — Subaru factory standard</td>
+                <td class="featured" data-label="CPO">Subaru factory standard</td>
               </tr>
               <tr>
                 <th>Eligibility</th>
                 <td data-label="Used">Most model years</td>
-                <td class="featured" data-label="CPO">Newer, lower-mileage Subarus</td>
+                <td class="featured" data-label="CPO">Newer, lower-mileage</td>
               </tr>
               <tr>
-                <th>Factory warranty add-on</th>
+                <th>Added warranty</th>
                 <td data-label="Used">Remaining original, if any</td>
-                <td class="featured" data-label="CPO">Extended Subaru CPO coverage</td>
+                <td class="featured" data-label="CPO">Extended CPO coverage</td>
               </tr>
               <tr>
-                <th>Vehicle history report</th>
+                <th>History report</th>
                 <td data-label="Used">Provided</td>
                 <td class="featured" data-label="CPO">Required and reviewed</td>
               </tr>
@@ -1416,9 +1414,9 @@
               <span class="cross-card__style">Meets Subaru standards</span>
             </div>
             <dl class="cross-card__specs">
-              <div class="cross-card__row"><dt>Inspection</dt><dd>Yes — Subaru factory standard</dd></div>
-              <div class="cross-card__row"><dt>Eligibility</dt><dd>Newer, lower-mileage Subarus</dd></div>
-              <div class="cross-card__row"><dt>Warranty add-on</dt><dd>Extended Subaru CPO coverage</dd></div>
+              <div class="cross-card__row"><dt>Inspection</dt><dd>Subaru factory standard</dd></div>
+              <div class="cross-card__row"><dt>Eligibility</dt><dd>Newer, lower-mileage</dd></div>
+              <div class="cross-card__row"><dt>Warranty add-on</dt><dd>Extended CPO coverage</dd></div>
               <div class="cross-card__row"><dt>History report</dt><dd>Required and reviewed</dd></div>
               <div class="cross-card__row"><dt>Best for</dt><dd>Lowest long-term risk</dd></div>
             </dl>
@@ -1435,14 +1433,14 @@
         <p>Subaru's CPO program adds a 7-year/100,000-mile Powertrain Limited Warranty measured from the original in-service date, on top of a factory multi-point inspection. For the exact CPO warranty terms, inspection checklist, and roadside details, see the official program page at <a href="https://www.subaru.com/vehicle-info/certified-pre-owned.html" rel="noopener">subaru.com</a>. Subaru sets those standards nationally; we apply them locally.</p>
 
         <h3>Which tier fits your budget</h3>
-        <p>Standard used Subarus suit shoppers who want the lowest sticker. CPO suits shoppers who plan to keep the car for years and want factory peace of mind. If your budget is tight, browse the lowest-priced units in our <a href="https://www.subarudalton.com/searchused.aspx" rel="noopener">used inventory</a> and ask which units qualify.</p>
+        <p>Standard used Subarus suit shoppers who want the lowest sticker. CPO suits shoppers who plan to keep the car for years and want factory peace of mind. If your budget is tight, view the lowest-priced units in our <a href="https://www.subarudalton.com/searchused.aspx" rel="noopener">used inventory</a> and ask which units qualify.</p>
       </section>
 
       <!-- §03 What we see on the lot -->
       <section class="s" id="on-the-lot">
         <div class="section-num"><span>03</span><span>From the front line</span></div>
         <h2 class="section-h">What we see <em>on the lot</em>.</h2>
-        <p class="lede">Our sales team walked the front line the week this page was written and pulled a snapshot of what was moving. As of June 2026, compact SUVs were the fastest-turning used segment we tracked, led by the Crosstrek and the Forester. Our used car manager, Juan Reynoso, verified each unit's history report before it went online.</p>
+        <p class="lede">Our team walked the front line the week this page was written. As of July 2026, compact SUVs were the fastest-turning used segment, led by the Crosstrek and Forester. Used Car Manager Juan Reynoso verified each history report.</p>
 
         <p>Last month, a shopper came in convinced she needed a brand-new Outback to get all-wheel drive she could trust on the I-5 grade. Our team pulled two used Outbacks and one CPO Forester from the same lot, confirmed the service records on each, and found a CPO unit that fit her budget with factory coverage still attached. She drove home in the certified car for less than the new payment she had braced for.</p>
 
@@ -1480,13 +1478,13 @@
         <h3 id="cta-inline-heading">Compare used and CPO Subarus on the Mile of Cars.</h3>
         <p class="lede">Come in and we'll line a budget-friendly used model up next to its CPO equivalent, pull both vehicle history reports, and run the real numbers side by side. Ask for that comparison when you reach out.</p>
         <div class="actions">
-          <a class="btn primary" href="https://www.subarudalton.com/searchused.aspx">Browse used inventory <span class="arrow">→</span></a>
+          <a class="btn primary" href="https://www.subarudalton.com/searchused.aspx">View Inventory <span class="arrow">→</span></a>
           <a class="btn ghost" href="https://www.subarudalton.com/contactus.aspx">Dalton Subaru Contact Portal</a>
         </div>
         <div class="meta">
           <div class="meta-item"><span class="k">Address</span><span class="v">2829 National City Blvd, National City CA</span></div>
           <div class="meta-item"><span class="k">Contact</span><span class="v"><a class="tel" href="https://www.subarudalton.com/contactus.aspx">Dalton Subaru Contact Portal</a></span></div>
-          <div class="meta-item"><span class="k">Reviews</span><span class="v"><a class="tel" href="https://www.google.com/search?q=dalton+subaru#lrd=0x80d95212f409b72d:0xd568cfc83045d35,1,,,," target="_blank" rel="noopener">4.7 ★ · 4,460 Google</a></span></div>
+          <div class="meta-item"><span class="k">Reviews</span><span class="v"><a class="tel" href="https://www.google.com/search?q=dalton+subaru#lrd=0x80d95212f409b72d:0xd568cfc83045d35,1,,,," target="_blank" rel="noopener">4.7 ★ · 4,480 Google</a></span></div>
           <div class="meta-item"><span class="k">Hours</span><span class="v">Mon-Sat 8:30-8 · Sun 10-6</span></div>
         </div>
       </aside>
@@ -1548,7 +1546,7 @@
         <p class="lede">We are an established Subaru dealership, part of Subaru's national Subaru Love Promise community commitment, serving National City, Chula Vista, and San Diego County from <strong>2829 National City Blvd, National City, CA 91950</strong>.</p>
 
         <div class="spec-strip stats">
-          <div class="item"><a class="tel" href="https://www.google.com/search?q=dalton+subaru#lrd=0x80d95212f409b72d:0xd568cfc83045d35,1,,,," target="_blank" rel="noopener"><div class="num">4.7<small> ★</small></div><div class="lbl">Google rating across 4,460 live reviews</div></a></div>
+          <div class="item"><a class="tel" href="https://www.google.com/search?q=dalton+subaru#lrd=0x80d95212f409b72d:0xd568cfc83045d35,1,,,," target="_blank" rel="noopener"><div class="num">4.7<small> ★</small></div><div class="lbl">Google rating across 4,480 live reviews</div></a></div>
           <div class="item"><div class="num">7<small>/100k</small></div><div class="lbl">CPO powertrain warranty from in-service date</div></div>
           <div class="item"><div class="num">5<small> models</small></div><div class="lbl">Crosstrek, Forester, Outback, Impreza, Ascent</div></div>
           <div class="item"><div class="num">Love</div><div class="lbl">Subaru Love Promise community commitment</div></div>
@@ -1558,7 +1556,7 @@
 
         <h3>How to get started</h3>
         <ul class="bullets">
-          <li><strong>Browse the current used inventory</strong>, used and CPO, at <a href="https://www.subarudalton.com/searchused.aspx" rel="noopener">subarudalton.com</a></li>
+          <li><strong>View the current used inventory</strong>, used and CPO, at <a href="https://www.subarudalton.com/searchused.aspx" rel="noopener">subarudalton.com</a></li>
           <li><strong>Line up financing</strong> on the <a href="https://www.subarudalton.com/finance.aspx" rel="noopener">finance page</a> at subarudalton.com</li>
           <li><strong>Schedule service</strong> for a car you already own at the <a href="https://www.subarudalton.com/schedule-service-appointment.html" rel="noopener">service scheduling page</a></li>
           <li><strong>Visit the showroom</strong> at 2829 National City Blvd, National City, CA 91950, on the Mile of Cars</li>
@@ -1575,7 +1573,7 @@
         <a class="tel" href="https://www.google.com/search?q=dalton+subaru#lrd=0x80d95212f409b72d:0xd568cfc83045d35,1,,,," target="_blank" rel="noopener">
           <div class="stars">★★★★★</div>
           <strong style="font-size:28px;">4.7</strong>
-          <div class="sub">Across 4,460 live customer reviews</div>
+          <div class="sub">Across 4,480 live customer reviews</div>
         </a>
       </div>
       <div class="chip">
@@ -1608,7 +1606,7 @@
       <div class="item">
         <a class="tel" href="https://www.google.com/search?q=dalton+subaru#lrd=0x80d95212f409b72d:0xd568cfc83045d35,1,,,," target="_blank" rel="noopener">
           <div class="num">4.7<small> ★</small></div>
-          <div class="lbl">Google rating across<br>4,460 live reviews</div>
+          <div class="lbl">Google rating across<br>4,480 live reviews</div>
         </a>
       </div>
       <div class="item">
@@ -1759,9 +1757,16 @@
           <div style="font-size:12px; color:var(--muted); margin-top:10px; letter-spacing:0.04em;">Dalton Subaru National City · 2829 National City Blvd, National City, CA 91950</div>
         </div>
 
-        <p style="font-size:15px; color:var(--ink-soft); max-width:660px;">Subaru Certified Pre-Owned program terms (the factory inspection, age and mileage eligibility, and the 7-year/100,000-mile powertrain warranty measured from the original in-service date) are published by Subaru of America at subaru.com and should be confirmed there. Fuel-economy figures are EPA estimates from fueleconomy.gov; open recalls by VIN should be verified at nhtsa.gov/recalls. The Google rating and review count cited on this page are live figures that change as new reviews post; check the current numbers on the dealership's <a href="https://www.google.com/search?q=dalton+subaru#lrd=0x80d95212f409b72d:0xd568cfc83045d35,1,,,," target="_blank" rel="noopener">Google Business Profile</a>. Used and CPO inventory, pricing, and individual vehicle history change constantly and should be re-verified before any deal is signed. For a specific used Subaru, reach Sales through the official <a class="tel" href="https://www.subarudalton.com/contactus.aspx"><strong>Dalton Subaru Contact Portal</strong></a>.</p>
+        <ul class="bullets" style="font-size:15px; color:var(--ink-soft); max-width:660px;">
+          <li><strong>Certified Pre-Owned terms.</strong> The factory inspection, age and mileage eligibility, and the 7-year/100,000-mile powertrain warranty measured from the original in-service date are published by Subaru of America at subaru.com.</li>
+          <li><strong>Fuel economy &amp; recalls.</strong> EPA estimates from fueleconomy.gov; open recalls by VIN should be verified at nhtsa.gov/recalls.</li>
+          <li><strong>Google rating.</strong> A live figure that changes as new reviews post &mdash; check the current number on the dealership's <a href="https://www.google.com/search?q=dalton+subaru#lrd=0x80d95212f409b72d:0xd568cfc83045d35,1,,,," target="_blank" rel="noopener">Google Business Profile</a>.</li>
+          <li><strong>Inventory &amp; pricing.</strong> Used and CPO stock, pricing, and individual vehicle history change constantly.</li>
+        </ul>
 
-        <p style="font-size:15px; color:var(--ink-soft); max-width:660px;"><em>If a question about buying a used Subaru at Dalton Subaru National City is not answered here, reach a sales advisor through the official <a class="tel" href="https://www.subarudalton.com/contactus.aspx">Dalton Subaru Contact Portal</a>, or browse the current used and CPO inventory at <a href="https://www.subarudalton.com/searchused.aspx" rel="noopener">subarudalton.com</a>.</em></p>
+        <p style="font-size:15px; color:var(--ink-soft); max-width:660px;">Re-verify any of the above before a deal is signed. For a specific used Subaru, reach Sales through the official <a class="tel" href="https://www.subarudalton.com/contactus.aspx"><strong>Dalton Subaru Contact Portal</strong></a>.</p>
+
+        <p style="font-size:15px; color:var(--ink-soft); max-width:660px;"><em>If a question about buying a used Subaru at Dalton Subaru National City is not answered here, reach a sales advisor through the official <a class="tel" href="https://www.subarudalton.com/contactus.aspx">Dalton Subaru Contact Portal</a>, or view the current used and CPO inventory at <a href="https://www.subarudalton.com/searchused.aspx" rel="noopener">subarudalton.com</a>.</em></p>
 
         <ul class="ext">
           <li><a href="https://www.subaru.com/vehicle-info/certified-pre-owned.html" rel="noopener" target="_blank">Subaru of America · Certified Pre-Owned program terms, inspection checklist, and powertrain warranty</a></li>
@@ -1780,9 +1785,9 @@
 <section class="closing-cta">
   <div class="wrap">
     <h2>Ready to find your <em>used Subaru</em>?</h2>
-    <p>Browse the current used and CPO inventory at subarudalton.com, then visit Dalton Subaru National City at 2829 National City Blvd to drive your top picks. We'll show you the real numbers, not just the sticker.</p>
+    <p>View the current used and CPO inventory at subarudalton.com, then visit Dalton Subaru National City at 2829 National City Blvd to drive your top picks. We'll show you the real numbers, not just the sticker.</p>
     <div class="actions">
-      <a class="btn primary" href="https://www.subarudalton.com/searchused.aspx">Browse used inventory <span class="arrow">→</span></a>
+      <a class="btn primary" href="https://www.subarudalton.com/searchused.aspx">View Inventory <span class="arrow">→</span></a>
       <a class="btn ghost" href="https://www.subarudalton.com/contactus.aspx">Dalton Subaru Contact Portal</a>
       <a class="btn ghost" href="https://www.google.com/maps/dir//''/data=!4m7!4m6!1m1!4e2!1m2!1m1!1s0x80d952125112d925:0xaf395218d244e259!3e0?g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAMYASAF" rel="noopener">Get Direction</a>
     </div>
